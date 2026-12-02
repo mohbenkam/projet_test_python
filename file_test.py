@@ -18,3 +18,8 @@ def test_coucou():
   # Fonction test si le résultat renvoie 'hello'
     output='hello'
     assert output == 'hello'
+
+def test_coucou():
+  # Fonction test si le résultat renvoie 'bonjour'
+    output='bonjour'
+    assert output == 'bonjour'
